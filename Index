@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101426">
+<title>Privacy Policy | Rosiey AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#0b1020;
+ color:#e8ecf8;
+ line-height:1.75;
+}
+header{
+ padding:45px 20px;
+ text-align:center;
+ background:linear-gradient(135deg,#171d3b,#422b70);
+}
+.logo{font-size:42px;font-weight:800;color:#fff}
+header p{color:#d2c9ff;margin:8px 0}
+main{
+ max-width:850px;
+ margin:30px auto;
+ padding:30px;
+ background:#151b30;
+ border:1px solid #293451;
+ border-radius:18px;
+}
+h2{color:#b9a4ff;margin-top:30px}
+h1{margin:0}
+p,li{color:#c8d0e5}
+a{color:#b9a4ff}
+.date{
+ color:#aab5d0;
+ font-size:14px;
+}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#8f9bb8;
+ font-size:13px;
+}
+@media(max-width:600px){
+ main{margin:15px;padding:22px}
+ .logo{font-size:34px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">Rosiey AI</div>
+ <h1>Privacy Policy</h1>
+ <p>Your privacy matters to us.</p>
+</header>
+
+<main>
+<p class="date">Effective Date: December 12, 2026</p>
+
+<p>Welcome to Rosiey AI. This Privacy Policy explains how information is handled when you use our AI chat application.</p>
+
+<h2>1. Information We Handle</h2>
+<p>Rosiey AI may process:</p>
+<ul>
+<li>Messages and prompts you send.</li>
+<li>Relevant conversation context.</li>
+<li>Chat history and preferences stored locally on your device.</li>
+</ul>
+
+<h2>2. AI Processing</h2>
+<p>Rosiey AI uses Google Gemini AI to generate responses. When you send a message, your message and relevant conversation context are transmitted through our Cloudflare Worker backend to Google's Gemini API for processing.</p>
+
+<h2>3. Local Storage</h2>
+<p>Chat history and certain preferences may be stored locally on your device. Clearing app data or uninstalling the application may remove locally stored information.</p>
+
+<h2>4. Third-Party Services</h2>
+<p>Rosiey AI uses these third-party services:</p>
+<ul>
+<li><strong>Google Gemini AI:</strong> Processes messages and generates AI responses.</li>
+<li><strong>Cloudflare Workers:</strong> Handles communication between the application and the AI service.</li>
+</ul>
+<p>These services process information under their respective privacy policies and terms.</p>
+<p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></p>
+<p><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a></p>
+
+<h2>5. Accounts and Firebase</h2>
+<p>This version of Rosiey AI does not use Firebase or require account registration or login.</p>
+
+<h2>6. Data Security</h2>
+<p>We use a backend service to handle AI API requests. However, no method of electronic transmission or storage can be guaranteed to be completely secure.</p>
+
+<h2>7. Children's Privacy</h2>
+<p>Rosiey AI is not intended to collect personal information from children. Users should avoid sharing passwords, financial details, or other sensitive personal information in AI conversations.</p>
+
+<h2>8. Policy Updates</h2>
+<p>We may update this Privacy Policy when our application or services change. Updates will be published on this page.</p>
+
+<h2>9. Contact Us</h2>
+<p>For privacy-related questions, contact us:</p>
+<p><strong>App:</strong> Rosiey AI</p>
+<p><strong>Email:</strong> heyrhs10@gmail.com</p>
+
+</main>
+
+<footer>
+© 2026 Rosiey AI. All rights reserved.
+</footer>
+
+</body>
+</html>
